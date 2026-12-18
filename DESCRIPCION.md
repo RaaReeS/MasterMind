@@ -1,0 +1,3 @@
+# MasterMind
+
+Juego web de Mastermind desarrollado en PHP como proyecto de clase de 2º DAW. El objetivo es descubrir una clave secreta de 4 colores distintos (elegidos entre 8 posibles) en un máximo de 10 intentos. Tras cada jugada, la aplicación indica cuántos colores están en la posición correcta y cuántos son correctos pero están mal colocados, sin revelar qué posiciones concretas son. El estado de la partida se conserva en sesión e incluye historial de intentos, opción de ver/ocultar la clave, contador de colores usados y pantalla final al ganar o agotar los intentos. El código sigue una estructura separada entre lógica (`class/`) y vistas (`view/`), con autoload PSR-4 mediante Composer y validación de entradas en servidor.
