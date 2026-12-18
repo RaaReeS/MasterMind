@@ -1,0 +1,9 @@
+{
+  "autoload":{
+    "psr-4": {
+      "Utils\\Controllers\\": "./class/controllers",
+      "Utils\\Templates\\": "./class/templates"
+    }
+  }
+
+}
