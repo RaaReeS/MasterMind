@@ -1,7 +1,6 @@
 # MasterMind (PHP)
-
-Proyecto de clase para la asignatura de **Desarrollo Web en Entorno Servidor (2º DAW)**.  
-Consiste en una implementación web del juego **Mastermind** desarrollada en PHP, aplicando separación de lógica y presentación, manejo de sesiones y validación de datos en servidor.
+  
+Proyecto de clase que consiste en una implementación web del juego **Mastermind** desarrollada en PHP, aplicando separación de lógica y presentación, manejo de sesiones y validación de datos en servidor.
 
 ## Descripción
 
